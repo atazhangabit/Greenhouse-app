@@ -7,10 +7,10 @@
 
 | Роль | Участник |
 | --- | --- |
-| Design/UI | [Имя Фамилия 1] |
-| Mobile/Frontend | [Имя Фамилия 2] |
-| Backend/Data | [Имя Фамилия 3] |
-| QA/PM | [Имя Фамилия 4] |
+| Design/UI | Gabit Atazhan |
+| Mobile/Frontend | Kuanyshkali Nurmuhammed |
+| Backend/Data | Bagytzhan Adilzhan |
+| QA/PM | Amanzhan Elnazar |
 
 Макеты Figma: https://www.figma.com/design/R6czHy3bIxlWwQI2bjvFMv/SuperGrow
 
